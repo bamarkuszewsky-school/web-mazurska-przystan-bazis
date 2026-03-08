@@ -37,8 +37,10 @@ Zdecydowaliśmy się na jeden główny komponent `App.tsx`, ponieważ:
 
 ---
 ## 4. Algorytm obliczania ceny
-(Opiszemy go szczegółowo, gdy napiszemy funkcję `calculateTotal`).
-Wzór ogólny: `(Cena za sprzęt * Godziny) + (Instruktor * Godziny) + Kapok`
+Funkcja `calculateTotal` dynamicznie wylicza sumę na podstawie 
+ceny bazowej sprzętu (Kajak: 20, Rower: 35, Omega: 150) mnożonej 
+przez liczbę godzin. Do wyniku doliczana jest stała opłata za kapok 
+(5 zł) oraz stawka godzinowa instruktora (50 zł/h) mnożona przez czas wynajmu.
 
 ---
 ## 5. Layout i Stylizacja (`Flexbox`)
@@ -49,13 +51,22 @@ Aplikacja wykorzystuje Flexbox do zachowania responsywności:
 
 ---
 ## 6. Wnioski z realizacji projektu (SDLC)
-* **Co było najtrudniejsze?** (Uzupełnij na końcu)
-* **Czego nowego się nauczyliście?** Pracy z procesem SDLC, obsługi Webhooków i GitHuba w trybie profesjonalnym.
-* **Co byście zmienili?** (Uzupełnij na końcu)
+* **Co było najtrudniejsze?** Połapanie się z całą aplikacją. Jeżeli nie ma się wprowadzonego 
+porządku w kodzie jak i ogółem plikach, jest ogromny bałagan.
+Dodatkowo napotkał mnie problem, popsuło mi się środowisko lokalne i poprawne działanie bibliotek node_modules.
+* **Czego nowego się nauczyliście?** Pracy z procesem SDLC (lecz tym razem samemu. Było to jak praca z drugą osobowością 😂), 
+nauczyłem się też rozwiązywania konfliktów z node_modules i efektywnego stylowania formularzy za pomocą Flexbox (jak na poprzendiej lekcji z froggy :D)
+obsługi Webhooków i Utrwaliłem sobie GitHuba, jest to bardzo wygodne, szczególnie na macku :>
+* **Co byście zmienili?** Trochę na samym początku pogubiłem się z plikami, 
+część jest w github-feed, częśc w README.md, część w announcements. Może to dlatego, 
+że nie było mnie na lekcji, gdzie przedstawiał Pan tą sprawę, ale polecam następnym 
+razem zrobić wszystkie zadania i teksty w jednym pliku, chyba, że zamiarem było stworzenie 
+takiego wrażenia. (Jestem osobą z trochę inną głową niż każdy, mogłem to też odebrać inaczej), 
+ale tak to poza tym wszystko było super!
 
 ---
 ## 7. Checklisty (Zaznacz [x])
-- [ ] Aplikacja uruchamia się bez błędów (npm start).
-- [ ] Konsola przeglądarki jest czysta (brak "red errors").
-- [ ] Wszystkie commity są widoczne na kanale #github-feed.
-- [ ] Pull Requesty zostały zaakceptowane.
+- [X] Aplikacja uruchamia się bez błędów (npm start).
+- [X] Konsola przeglądarki jest czysta (brak "red errors").
+- [X] Wszystkie commity są widoczne na kanale #github-feed.
+- [X] Pull Requesty zostały zaakceptowane.
